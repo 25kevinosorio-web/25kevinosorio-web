@@ -1,16 +1,42 @@
-## Hi there 👋
+# 🎓 Kevin Osorio  
+👨‍🎓 Estudiante de Ingeniería en Sistemas  
 
-<!--
-**25kevinosorio-web/25kevinosorio-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Sobre mí
+Me gusta aprender sobre tecnología y desarrollo de software.  
+Estoy enfocado en mejorar en programación y hacer proyectos prácticos.
+
+
+
+## 📚 Áreas de aprendizaje
+- 💻 Programación  
+- 🗄️ Bases de datos  
+- 🛠️Herramientas tecnológicas
+
+
+
+## ⚙️ Tecnologías
+### 🧠 Lenguajes
+- 🔷 C#   
+- 💠 C++   
+- 📘 Pascal   
+- 🪟 Windows Forms   
+- 🧩 PSeInt  
+
+### 🎨 Frontend
+- 🌐 HTML  
+
+
+
+## 🎯 Objetivo
+Seguir aprendiendo, mejorar cada día y desarrollar proyectos que me ayuden a crecer profesionalmente 🚀
+
+
+
+## 📫 Contacto
+📧 25kevinosorio@gmail.com
+
+
+
+⭐ Perfil enfocado en el aprendizaje.
